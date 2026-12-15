@@ -1,0 +1,791 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dota 2 — фан-портал: герої, ігровий світ і галерея</title>
+    <meta name="description" content="Фан-портал Dota 2: герої та їхні ролі, механіки гри, ігровий світ і галерея.">
+    <meta name="keywords" content="Dota 2, герої Dota 2, Radiant, Dire, Рошан, The International, фан-портал">
+    <meta name="author" content="Навчальний проєкт">
+    <meta property="og:title" content="Dota 2 — світ командної стратегії">
+    <meta property="og:description" content="Герої, механіки та галерея Dota 2 в одному фан-порталі.">
+    <meta property="og:type" content="website">
+    <meta property="og:image" content="assets/img/gallery/keyart.jpg">
+    <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&family=Russo+One&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <a class="skip-link" href="#main-content">До основного вмісту</a>
+
+    <svg class="svg-sprite" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg">
+        <symbol id="icon-arrow" viewBox="0 0 24 24">
+            <path d="M5 12h14M13 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+        </symbol>
+        <symbol id="icon-arrow-up-right" viewBox="0 0 24 24">
+            <path d="M7 17 17 7M8 7h9v9" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+        </symbol>
+        <symbol id="icon-chevron" viewBox="0 0 24 24">
+            <path d="m7 10 5 5 5-5" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+        </symbol>
+        <symbol id="icon-search" viewBox="0 0 24 24">
+            <circle cx="11" cy="11" r="6.5" fill="none" stroke="currentColor" stroke-width="1.8"/>
+            <path d="m16 16 4 4" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/>
+        </symbol>
+        <symbol id="icon-close" viewBox="0 0 24 24">
+            <path d="m6 6 12 12M18 6 6 18" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/>
+        </symbol>
+        <symbol id="icon-external" viewBox="0 0 24 24">
+            <path d="M14 5h5v5M19 5l-8 8" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+            <path d="M18 13v5a1 1 0 0 1-1 1H6a1 1 0 0 1-1-1V7a1 1 0 0 1 1-1h5" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/>
+        </symbol>
+        <symbol id="icon-sun" viewBox="0 0 24 24">
+            <circle cx="12" cy="12" r="4" fill="none" stroke="currentColor" stroke-width="1.7"/>
+            <path d="M12 2v2.5M12 19.5V22M4.9 4.9l1.8 1.8M17.3 17.3l1.8 1.8M2 12h2.5M19.5 12H22M4.9 19.1l1.8-1.8M17.3 6.7l1.8-1.8" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/>
+        </symbol>
+        <symbol id="icon-moon" viewBox="0 0 24 24">
+            <path d="M20 15.4A8.5 8.5 0 0 1 8.6 4a8.5 8.5 0 1 0 11.4 11.4Z" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round"/>
+        </symbol>
+        <symbol id="icon-lane" viewBox="0 0 24 24">
+            <path d="M4 4c4 0 5 4 8 4s4-4 8-4M4 20c4 0 5-4 8-4s4 4 8 4M4 12c4 0 5-3 8-3s4 3 8 3" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/>
+        </symbol>
+        <symbol id="icon-river" viewBox="0 0 24 24">
+            <path d="M3 7c3 0 3 2 6 2s3-2 6-2 3 2 6 2M3 12c3 0 3 2 6 2s3-2 6-2 3 2 6 2M3 17c3 0 3 2 6 2s3-2 6-2 3 2 6 2" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/>
+        </symbol>
+        <symbol id="icon-forest" viewBox="0 0 24 24">
+            <path d="m7 3-3 6h2l-3 5h4v4h2v-4h4L10 9h2L9 3H7Zm10 2-2 4h1.5l-2.5 4h3v7h2v-7h3l-2.5-4H21L18 5h-1Z" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round"/>
+        </symbol>
+        <symbol id="icon-shield" viewBox="0 0 24 24">
+            <path d="M12 3c2.2 1.7 4.4 2.5 7 2.7v5.1c0 4.8-2.8 8.2-7 10.2-4.2-2-7-5.4-7-10.2V5.7C7.6 5.5 9.8 4.7 12 3Z" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round"/>
+            <path d="M9.2 12.1 11.1 14l3.8-4" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/>
+        </symbol>
+        <symbol id="icon-coin" viewBox="0 0 24 24">
+            <ellipse cx="12" cy="7" rx="7" ry="3.2" fill="none" stroke="currentColor" stroke-width="1.7"/>
+            <path d="M5 7v5c0 1.8 3.1 3.2 7 3.2s7-1.4 7-3.2V7M5 12v5c0 1.8 3.1 3.2 7 3.2s7-1.4 7-3.2v-5" fill="none" stroke="currentColor" stroke-width="1.7"/>
+        </symbol>
+        <symbol id="icon-trophy" viewBox="0 0 24 24">
+            <path d="M8 4h8v4.5a4 4 0 0 1-8 0V4Z" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round"/>
+            <path d="M8 6H4.5v1.5A3.5 3.5 0 0 0 8 11M16 6h3.5v1.5A3.5 3.5 0 0 1 16 11M12 12.5V17M8 20h8M9.5 17h5" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/>
+        </symbol>
+        <symbol id="icon-book" viewBox="0 0 24 24">
+            <path d="M4 5.5A2.5 2.5 0 0 1 6.5 3H11v17H6.5A2.5 2.5 0 0 0 4 22V5.5ZM20 5.5A2.5 2.5 0 0 0 17.5 3H13v17h4.5A2.5 2.5 0 0 1 20 22V5.5Z" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/>
+        </symbol>
+        <symbol id="icon-check" viewBox="0 0 24 24">
+            <path d="m5 12.5 4.5 4.5L19 7.5" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"/>
+        </symbol>
+    </svg>
+
+    <header class="site-header">
+        <div class="header-inner">
+            <a class="brand" href="#home" aria-label="Dota 2 — фан-портал, на головну">
+                <svg class="brand-mark" viewBox="0 0 64 64" aria-hidden="true">
+                    <defs>
+                        <linearGradient id="brandGradient" x1="0" y1="0" x2="1" y2="1">
+                            <stop offset="0" stop-color="#ff8a5c"/>
+                            <stop offset="1" stop-color="#b83e29"/>
+                        </linearGradient>
+                    </defs>
+                    <path d="M32 4 57 20 48 51 32 60 16 51 7 20Z" fill="url(#brandGradient)"/>
+                    <path d="M32 14 44 32 32 50 20 32Z" fill="#0a0b0e"/>
+                    <path d="M32 22 37.5 32 32 42 26.5 32Z" fill="#f2eee6"/>
+                </svg>
+                <span class="brand-copy">
+                    <strong>DOTA <span>2</span></strong>
+                    <small>Фан-портал</small>
+                </span>
+            </a>
+
+            <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav" aria-label="Відкрити меню">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+
+            <nav class="site-nav" id="site-nav" aria-label="Головна навігація">
+                <ul class="nav-list">
+                    <li><a class="nav-link" href="#home" data-route="home">Головна</a></li>
+                    <li><a class="nav-link" href="#heroes" data-route="heroes">Герої</a></li>
+                    <li><a class="nav-link" href="#world" data-route="world">Ігровий світ</a></li>
+                    <li><a class="nav-link" href="#gallery" data-route="gallery">Галерея</a></li>
+                    <li><a class="nav-link" href="#about" data-route="about">Про проєкт</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main id="main-content" tabindex="-1">
+        <section class="tab-panel" id="panel-home" data-panel="home" aria-labelledby="home-title">
+            <div class="shell hero">
+                <div class="hero-copy">
+                    <p class="eyebrow"><span class="eyebrow-mark"></span>Безкоштовна MOBA 5×5 від Valve</p>
+                    <h1 id="home-title">Світ, де кожен <span class="accent-text">бій</span> стає легендою</h1>
+                    <p class="hero-lead">Dota 2 — командна стратегія, у якій дві п’ятірки героїв борються за Ancient. Обирайте роль, збирайте предмети та перемагайте разом із командою.</p>
+                    <div class="hero-actions">
+                        <a class="btn btn-primary" href="#heroes">
+                            Дослідити героїв
+                            <svg class="icon"><use href="#icon-arrow"></use></svg>
+                        </a>
+                        <a class="btn btn-ghost" href="#world">
+                            Ігровий світ
+                            <span class="btn-note">Карта та механіки</span>
+                        </a>
+                    </div>
+                    <dl class="hero-stats">
+                        <div>
+                            <dt>Формат</dt>
+                            <dd>5 × 5</dd>
+                        </div>
+                        <div>
+                            <dt>Героїв</dt>
+                            <dd>120+</dd>
+                        </div>
+                        <div>
+                            <dt>Сторони</dt>
+                            <dd>2</dd>
+                        </div>
+                        <div>
+                            <dt>Реліз</dt>
+                            <dd>2013</dd>
+                        </div>
+                    </dl>
+                </div>
+
+                <div class="hero-visual">
+                    <div class="hero-orbit" aria-hidden="true"></div>
+                    <div class="hero-frame">
+                        <img
+                            src="assets/img/gallery/keyart.jpg"
+                            alt="Ключовий арт Dota 2 із групою героїв гри"
+                            width="1600"
+                            height="517"
+                            fetchpriority="high"
+                            decoding="async"
+                        >
+                        <span class="hero-frame-badge">Radiant <b>vs</b> Dire</span>
+                        <div class="hero-frame-caption">
+                            <span>Defense of the Ancients</span>
+                            <strong>Командна стратегія · MOBA</strong>
+                        </div>
+                    </div>
+                    <a class="floating-card" href="#gallery">
+                        <svg class="icon"><use href="#icon-trophy"></use></svg>
+                        <span>
+                            <small>Головний турнір</small>
+                            <strong>The International</strong>
+                        </span>
+                        <svg class="icon icon-arrow"><use href="#icon-arrow-up-right"></use></svg>
+                    </a>
+                </div>
+            </div>
+
+            <section class="section shell" aria-labelledby="about-game-title">
+                <div class="section-heading">
+                    <p class="eyebrow">Про гру</p>
+                    <h2 id="about-game-title">Одна арена. Дві сторони. Нескінченні стратегії.</h2>
+                </div>
+                <div class="intro-grid">
+                    <div class="prose">
+                        <p class="lead">Dota 2 — це безкоштовна командна гра в жанрі MOBA, розроблена Valve. Вона продовжує ідеї легендарної DotA для Warcraft III та збирає мільйони гравців по всьому світу.</p>
+                        <p>У кожному матчі зустрічаються дві команди по п’ять гравців: <strong>Radiant</strong> і <strong>Dire</strong>. Щоб перемогти, потрібно знищити ворожий Ancient, захистивши власний. Шлях до цього складається з драфту, боротьби за лінії, контролю карти, економіки та командних сутичок.</p>
+                        <p>Понад 120 героїв, десятки предметів і здібностей створюють безліч стратегій. Саме тому Dota 2 вимагає не лише швидкої реакції, а й планування, комунікації та розуміння ролей.</p>
+                        <a class="text-link" href="#world">
+                            Більше про механіки гри
+                            <svg class="icon"><use href="#icon-arrow"></use></svg>
+                        </a>
+                    </div>
+                    <div class="pillar-list">
+                        <article class="pillar">
+                            <span class="pillar-number">01</span>
+                            <div>
+                                <h3>Командна гра 5×5</h3>
+                                <p>Від керрі, який масштабується в пізній грі, до підтримки, що створює простір для союзників, — важлива кожна роль.</p>
+                            </div>
+                        </article>
+                        <article class="pillar">
+                            <span class="pillar-number">02</span>
+                            <div>
+                                <h3>Герої з характером</h3>
+                                <p>Кожен персонаж має власні здібності, атрибут і стиль гри. Комбінації героїв визначають, як команда діятиме на карті.</p>
+                            </div>
+                        </article>
+                        <article class="pillar">
+                            <span class="pillar-number">03</span>
+                            <div>
+                                <h3>Постійний розвиток</h3>
+                                <p>Баланс, карта й предмети змінюються з оновленнями. Досвідчені гравці весь час відкривають гру заново.</p>
+                            </div>
+                        </article>
+                    </div>
+                </div>
+            </section>
+
+            <section class="section shell" aria-labelledby="factions-title">
+                <div class="section-heading section-heading-row">
+                    <div>
+                        <p class="eyebrow">Два береги</p>
+                        <h2 id="factions-title">Radiant і Dire</h2>
+                    </div>
+                    <p class="section-note">Різні сторони карти — одна мета: знищити ворожий Ancient.</p>
+                </div>
+                <div class="faction-grid">
+                    <article class="faction-card faction-radiant">
+                        <span class="faction-icon"><svg class="icon"><use href="#icon-sun"></use></svg></span>
+                        <p class="eyebrow">Сили Світла</p>
+                        <h3>Radiant</h3>
+                        <p>Світла частина карти з теплою палітрою та зеленими лісами. База Radiant розташована в нижньому лівому куті арени.</p>
+                        <ul>
+                            <li>Захищає власний Ancient у південно-західній частині карти.</li>
+                            <li>Символізує сили природи, світла й відновлення.</li>
+                            <li>Має ті самі ігрові правила, що й протилежна сторона.</li>
+                        </ul>
+                    </article>
+                    <div class="faction-vs" aria-hidden="true">VS</div>
+                    <article class="faction-card faction-dire">
+                        <span class="faction-icon"><svg class="icon"><use href="#icon-moon"></use></svg></span>
+                        <p class="eyebrow">Сили Пітьми</p>
+                        <h3>Dire</h3>
+                        <p>Темна частина карти з вулканічним ландшафтом і червоними відтінками. База Dire розташована у верхньому правому куті.</p>
+                        <ul>
+                            <li>Захищає власний Ancient у північно-східній частині карти.</li>
+                            <li>Символізує сили пітьми, руйнування та вогню.</li>
+                            <li>Має ті самі ігрові правила, що й протилежна сторона.</li>
+                        </ul>
+                    </article>
+                </div>
+            </section>
+
+            <section class="section shell" aria-labelledby="portal-title">
+                <div class="section-heading section-heading-row">
+                    <div>
+                        <p class="eyebrow">Навігація порталом</p>
+                        <h2 id="portal-title">Що варто дослідити</h2>
+                    </div>
+                    <p class="section-note">Окремі розділи для героїв, механік, галереї та інформації про проєкт.</p>
+                </div>
+                <div class="portal-grid">
+                    <a class="portal-card" href="#heroes">
+                        <span class="portal-number">01</span>
+                        <svg class="icon portal-icon"><use href="#icon-shield"></use></svg>
+                        <h3>Герої</h3>
+                        <p>Добірка персонажів, їхні атрибути, ролі та ключові здібності.</p>
+                        <span class="portal-arrow"><svg class="icon"><use href="#icon-arrow"></use></svg></span>
+                    </a>
+                    <a class="portal-card" href="#world">
+                        <span class="portal-number">02</span>
+                        <svg class="icon portal-icon"><use href="#icon-lane"></use></svg>
+                        <h3>Ігровий світ</h3>
+                        <p>Карта, етапи матчу, ролі в команді та словник основних термінів.</p>
+                        <span class="portal-arrow"><svg class="icon"><use href="#icon-arrow"></use></svg></span>
+                    </a>
+                    <a class="portal-card" href="#gallery">
+                        <span class="portal-number">03</span>
+                        <svg class="icon portal-icon"><use href="#icon-trophy"></use></svg>
+                        <h3>Галерея</h3>
+                        <p>Ілюстрації, локації, турніри та кадри з ігрового процесу.</p>
+                        <span class="portal-arrow"><svg class="icon"><use href="#icon-arrow"></use></svg></span>
+                    </a>
+                    <a class="portal-card" href="#about">
+                        <span class="portal-number">04</span>
+                        <svg class="icon portal-icon"><use href="#icon-book"></use></svg>
+                        <h3>Про проєкт</h3>
+                        <p>Ідея, технології, джерела та відповіді на поширені запитання.</p>
+                        <span class="portal-arrow"><svg class="icon"><use href="#icon-arrow"></use></svg></span>
+                    </a>
+                </div>
+            </section>
+        </section>
+
+        <section class="tab-panel" id="panel-heroes" data-panel="heroes" aria-labelledby="heroes-title" hidden>
+            <div class="shell page-head">
+                <p class="eyebrow">Довідник героїв</p>
+                <h1 id="heroes-title">Обери свого героя</h1>
+                <p class="page-lead">Дванадцять героїв різних атрибутів і ролей. Фільтруйте добірку, шукайте за назвою та відкривайте деталі про здібності.</p>
+            </div>
+
+            <section class="section shell" aria-label="Каталог героїв">
+                <div class="toolbar">
+                    <div class="filter-chips" role="group" aria-label="Фільтр героїв за атрибутом">
+                        <button class="chip is-active" type="button" data-hero-filter="all" aria-pressed="true">Усі <span>12</span></button>
+                        <button class="chip" type="button" data-hero-filter="strength" aria-pressed="false">Сила <span>3</span></button>
+                        <button class="chip" type="button" data-hero-filter="agility" aria-pressed="false">Спритність <span>5</span></button>
+                        <button class="chip" type="button" data-hero-filter="intelligence" aria-pressed="false">Інтелект <span>3</span></button>
+                        <button class="chip" type="button" data-hero-filter="universal" aria-pressed="false">Універсальні <span>1</span></button>
+                    </div>
+                    <label class="search-field" for="hero-search">
+                        <svg class="icon"><use href="#icon-search"></use></svg>
+                        <span class="visually-hidden">Пошук героя</span>
+                        <input id="hero-search" type="search" placeholder="Знайти героя…" autocomplete="off">
+                    </label>
+                </div>
+
+                <div class="results-row">
+                    <p class="results-line" aria-live="polite">Показано <strong id="hero-count">12</strong> героїв</p>
+                    <button class="text-button" type="button" id="hero-reset" hidden>Скинути фільтри</button>
+                </div>
+
+                <div class="hero-grid" id="hero-grid"></div>
+                <div class="empty-state" id="hero-empty" hidden>
+                    <svg class="icon"><use href="#icon-search"></use></svg>
+                    <h2>Нічого не знайдено</h2>
+                    <p>Спробуйте інше ім’я або змініть атрибут.</p>
+                    <button class="btn btn-ghost" type="button" id="hero-empty-reset">Скинути фільтри</button>
+                </div>
+            </section>
+
+            <section class="section shell" aria-labelledby="attributes-title">
+                <div class="section-heading">
+                    <p class="eyebrow">Основи</p>
+                    <h2 id="attributes-title">Атрибути героїв</h2>
+                    <p class="section-lead">Кожна одиниця основного атрибута дає герою базові бонуси. Точні значення можуть змінюватися з балансними оновленнями.</p>
+                </div>
+                <div class="attribute-grid">
+                    <article class="attribute-card attribute-strength">
+                        <span class="attribute-dot"></span>
+                        <h3>Сила</h3>
+                        <p>Більше здоров’я та його відновлення. Типово — танки, ініціатори й міцні герої ближнього бою.</p>
+                        <span class="attribute-formula">+22 HP · +0.1 HP regen</span>
+                    </article>
+                    <article class="attribute-card attribute-agility">
+                        <span class="attribute-dot"></span>
+                        <h3>Спритність</h3>
+                        <p>Швидкість атаки й броня. Часто обирається керрі, які покладаються на фізичну шкоду.</p>
+                        <span class="attribute-formula">+1 attack speed · +0.167 armor</span>
+                    </article>
+                    <article class="attribute-card attribute-intelligence">
+                        <span class="attribute-dot"></span>
+                        <h3>Інтелект</h3>
+                        <p>Запас і відновлення манни, а також невеликий опір магії. Основа для магів і підтримки.</p>
+                        <span class="attribute-formula">+12 mana · +0.05 regen · +0.1% magic resist</span>
+                    </article>
+                    <article class="attribute-card attribute-universal">
+                        <span class="attribute-dot"></span>
+                        <h3>Універсальний</h3>
+                        <p>Герой отримує шкоду від атаки за кожен із трьох основних атрибутів. Це дає гнучкість у збірках.</p>
+                        <span class="attribute-formula">+0.7 damage за кожен атрибут</span>
+                    </article>
+                </div>
+            </section>
+        </section>
+
+        <section class="tab-panel" id="panel-world" data-panel="world" aria-labelledby="world-title" hidden>
+            <div class="shell page-head">
+                <p class="eyebrow">Механіки та правила</p>
+                <h1 id="world-title">Як живе Dota 2</h1>
+                <p class="page-lead">Карта, лінії, Рошан і рольова структура — базові орієнтири, без яких складно зрозуміти матч. Почніть із загальної картини, а потім загляньте в деталі.</p>
+            </div>
+
+            <section class="section shell" aria-labelledby="map-title">
+                <div class="world-overview">
+                    <figure class="map-figure">
+                        <span class="media-badge">Ігрова карта</span>
+                        <img
+                            src="assets/img/gallery/map.webp"
+                            alt="Карта Dota 2 з висоти пташиного польоту з лініями, річкою та базами"
+                            width="1125"
+                            height="633"
+                            loading="lazy"
+                            decoding="async"
+                        >
+                        <figcaption>Три лінії з’єднують бази Radiant і Dire, а річка ділить карту навпіл.</figcaption>
+                    </figure>
+                    <div class="world-copy">
+                        <p class="eyebrow">Поле бою</p>
+                        <h2 id="map-title">Карта, яку потрібно читати</h2>
+                        <p>Матч відбувається на квадратній карті. Бази команд розташовані в протилежних кутах, між ними проходять три лінії, а річка перетинає арену по діагоналі. Лісові табори, руни й Рошан створюють додаткові можливості для контролю.</p>
+                        <ul class="map-legend">
+                            <li><span>01</span><div><strong>Бази й Ancient</strong><p>Головні споруди, захист яких визначає результат матчу.</p></div></li>
+                            <li><span>02</span><div><strong>Три лінії</strong><p>Верхня, середня й нижня — основні шляхи руху крипів і героїв.</p></div></li>
+                            <li><span>03</span><div><strong>Річка та руни</strong><p>Зона контролю в центрі карти й джерело тимчасових бонусів.</p></div></li>
+                            <li><span>04</span><div><strong>Ліс і Рошан</strong><p>Нейтральні табори для фарму та бос, що дає Aegis.</p></div></li>
+                        </ul>
+                    </div>
+                </div>
+            </section>
+
+            <section class="section shell" aria-labelledby="mechanics-title">
+                <div class="section-heading">
+                    <p class="eyebrow">Ключові системи</p>
+                    <h2 id="mechanics-title">Механіки, які формують матч</h2>
+                </div>
+                <div class="mechanics-grid">
+                    <article class="mechanic-card">
+                        <span class="mechanic-icon"><svg class="icon"><use href="#icon-lane"></use></svg></span>
+                        <h3>Три лінії</h3>
+                        <p>Верхня, середня й нижня лінії з’єднують бази. На них воюють крипи, стоять вежі та розгортається рання гра.</p>
+                    </article>
+                    <article class="mechanic-card">
+                        <span class="mechanic-icon"><svg class="icon"><use href="#icon-river"></use></svg></span>
+                        <h3>Річка та руни</h3>
+                        <p>Річка перетинає карту по діагоналі. У ній з’являються руни, які дають команді тимчасові бонуси.</p>
+                    </article>
+                    <article class="mechanic-card">
+                        <span class="mechanic-icon"><svg class="icon"><use href="#icon-forest"></use></svg></span>
+                        <h3>Ліс і нейтрали</h3>
+                        <p>Між лініями розташовані табори нейтральних істот. Вони дають золото й досвід та допомагають змінити темп гри.</p>
+                    </article>
+                    <article class="mechanic-card">
+                        <span class="mechanic-icon"><svg class="icon"><use href="#icon-shield"></use></svg></span>
+                        <h3>Рошан і Aegis</h3>
+                        <p>Рошан — сильний нейтральний бос. Перемога над ним дає Aegis of the Immortal і шанс на вирішальний штурм.</p>
+                    </article>
+                    <article class="mechanic-card">
+                        <span class="mechanic-icon"><svg class="icon"><use href="#icon-sun"></use></svg></span>
+                        <h3>День і ніч</h3>
+                        <p>Цикл дня та ночі змінює освітлення й радіус огляду героїв, а окремі здібності працюють по-різному.</p>
+                    </article>
+                    <article class="mechanic-card">
+                        <span class="mechanic-icon"><svg class="icon"><use href="#icon-coin"></use></svg></span>
+                        <h3>Економіка</h3>
+                        <p>Золото надходить за добивання крипів, знищення веж і вбивства. Його витрачають на предмети, що підсилюють героя.</p>
+                    </article>
+                </div>
+            </section>
+
+            <section class="section shell" aria-labelledby="match-title">
+                <div class="section-heading">
+                    <p class="eyebrow">Хронологія</p>
+                    <h2 id="match-title">Від драфту до Ancient</h2>
+                </div>
+                <ol class="match-timeline">
+                    <li>
+                        <span class="timeline-number">01</span>
+                        <div>
+                            <h3>Драфт</h3>
+                            <p>Команди обирають героїв і формують склад. У Captains Mode також є етап банів, де виключають небажаних персонажів.</p>
+                        </div>
+                    </li>
+                    <li>
+                        <span class="timeline-number">02</span>
+                        <div>
+                            <h3>Лінійна стадія</h3>
+                            <p>Перші хвилини матчу: добивання крипів, контроль рун, боротьба за досвід і безпечні позиції для кожного героя.</p>
+                        </div>
+                    </li>
+                    <li>
+                        <span class="timeline-number">03</span>
+                        <div>
+                            <h3>Середина гри</h3>
+                            <p>Команди збираються для сутичок, руйнують вежі, контролюють ліс і ключові об’єкти на карті.</p>
+                        </div>
+                    </li>
+                    <li>
+                        <span class="timeline-number">04</span>
+                        <div>
+                            <h3>Боротьба за Рошана</h3>
+                            <p>Aegis дає команді друге життя й відкриває можливість для впевненішого штурму ворожої бази.</p>
+                        </div>
+                    </li>
+                    <li>
+                        <span class="timeline-number">05</span>
+                        <div>
+                            <h3>Пізня гра</h3>
+                            <p>Помилки коштують дорого. Знищення казарм і ворожого Ancient завершує матч на користь однієї з команд.</p>
+                        </div>
+                    </li>
+                </ol>
+            </section>
+
+            <section class="section shell" aria-labelledby="roles-title">
+                <div class="section-heading">
+                    <p class="eyebrow">Командна структура</p>
+                    <h2 id="roles-title">П’ять ролей — одна команда</h2>
+                    <p class="section-lead">Розподіл позицій допомагає команді ділити лінії, золото й відповідальність за темп гри.</p>
+                </div>
+                <div class="role-grid">
+                    <article class="role-card">
+                        <span class="role-number">1</span>
+                        <h3>Керрі <small>Carry</small></h3>
+                        <p>Основна фізична шкода в пізній грі. Потребує часу на фарм і захисту від команди.</p>
+                    </article>
+                    <article class="role-card">
+                        <span class="role-number">2</span>
+                        <h3>Мід <small>Mid</small></h3>
+                        <p>Грає на центральній лінії, швидко отримує рівні та впливає на темп матчу.</p>
+                    </article>
+                    <article class="role-card">
+                        <span class="role-number">3</span>
+                        <h3>Офлейн <small>Offlane</small></h3>
+                        <p>Тримає складну лінію, створює простір і часто стає ініціатором боротьби.</p>
+                    </article>
+                    <article class="role-card">
+                        <span class="role-number">4</span>
+                        <h3>Софт-сапорт <small>Position 4</small></h3>
+                        <p>Допомагає з ганками, контролем рун і тиском на карті, не забираючи багато золота.</p>
+                    </article>
+                    <article class="role-card">
+                        <span class="role-number">5</span>
+                        <h3>Хард-сапорт <small>Position 5</small></h3>
+                        <p>Забезпечує команду оглядом, предметами підтримки та захищає керрі на лінії.</p>
+                    </article>
+                </div>
+            </section>
+
+            <section class="section shell" aria-labelledby="glossary-title">
+                <div class="section-heading">
+                    <p class="eyebrow">Словник</p>
+                    <h2 id="glossary-title">Коротко про головне</h2>
+                </div>
+                <div class="glossary-grid">
+                    <details class="glossary-item">
+                        <summary>Що таке Ancient? <svg class="icon"><use href="#icon-chevron"></use></svg></summary>
+                        <p>Головна будівля на базі кожної команди. Знищення ворожого Ancient означає перемогу в матчі.</p>
+                    </details>
+                    <details class="glossary-item">
+                        <summary>Що дає Aegis of the Immortal? <svg class="icon"><use href="#icon-chevron"></use></svg></summary>
+                        <p>Aegis дозволяє герою відродитися на місці смерті після короткої затримки. Предмет зникає після використання або після завершення часу дії.</p>
+                    </details>
+                    <details class="glossary-item">
+                        <summary>Хто такі крипи? <svg class="icon"><use href="#icon-chevron"></use></svg></summary>
+                        <p>Юніти, які регулярно з’являються на лініях і йдуть у бік ворожої бази. Добивання крипів дає золото й досвід.</p>
+                    </details>
+                    <details class="glossary-item">
+                        <summary>Що таке драфт? <svg class="icon"><use href="#icon-chevron"></use></svg></summary>
+                        <p>Етап вибору героїв перед матчем. У режимі Captains Mode команди також по черзі блокують персонажів.</p>
+                    </details>
+                    <details class="glossary-item">
+                        <summary>Навіщо потрібні руни? <svg class="icon"><use href="#icon-chevron"></use></svg></summary>
+                        <p>Руни в річці дають тимчасові бонуси: золото, відновлення, прискорення, невидимість або посилення шкоди.</p>
+                    </details>
+                    <details class="glossary-item">
+                        <summary>Що робить Smoke of Deceit? <svg class="icon"><use href="#icon-chevron"></use></svg></summary>
+                        <p>Смоук приховує команду від ворожих юнітів і огляду, доки герої не наблизяться до суперника. Його використовують для несподіваних атак.</p>
+                    </details>
+                </div>
+            </section>
+        </section>
+
+        <section class="tab-panel" id="panel-gallery" data-panel="gallery" aria-labelledby="gallery-title" hidden>
+            <div class="shell page-head">
+                <p class="eyebrow">Атмосфера гри</p>
+                <h1 id="gallery-title">Галерея Dota 2</h1>
+                <p class="page-lead">Ілюстрації, локації, турніри та кадри з гри. Натисніть на зображення, щоб відкрити його в повноекранному перегляді.</p>
+            </div>
+
+            <section class="section shell" aria-label="Галерея зображень">
+                <div class="gallery-toolbar">
+                    <div class="filter-chips" role="group" aria-label="Фільтр галереї">
+                        <button class="chip is-active" type="button" data-gallery-filter="all" aria-pressed="true">Усі</button>
+                        <button class="chip" type="button" data-gallery-filter="art" aria-pressed="false">Ілюстрації</button>
+                        <button class="chip" type="button" data-gallery-filter="locations" aria-pressed="false">Локації</button>
+                        <button class="chip" type="button" data-gallery-filter="tournaments" aria-pressed="false">Турніри</button>
+                        <button class="chip" type="button" data-gallery-filter="gameplay" aria-pressed="false">Геймплей</button>
+                    </div>
+                    <p class="results-line" aria-live="polite">Показано <strong id="gallery-count">6</strong> зображень</p>
+                </div>
+                <div class="gallery-grid" id="gallery-grid"></div>
+                <p class="gallery-note">Dota 2 та пов’язані зображення належать Valve Corporation. Матеріали використано в навчальному фан-проєкті.</p>
+            </section>
+        </section>
+
+        <section class="tab-panel" id="panel-about" data-panel="about" aria-labelledby="about-title" hidden>
+            <div class="shell page-head">
+                <p class="eyebrow">Про портал</p>
+                <h1 id="about-title">Навіщо створений цей сайт</h1>
+                <p class="page-lead">Це навчальний фан-портал, який поєднує контент про Dota 2 з демонстрацією практичних навичок HTML і CSS.</p>
+            </div>
+
+            <section class="section shell" aria-labelledby="project-info-title">
+                <div class="about-grid">
+                    <article class="about-card about-card-wide">
+                        <p class="eyebrow">Ідея</p>
+                        <h2 id="project-info-title">Один продукт, а не набір окремих сторінок</h2>
+                        <p>Портал зібраний як односторінковий застосунок із п’ятьма вкладками. Кожен розділ має власну роль: головна знайомить із грою, довідник показує героїв, «Ігровий світ» пояснює механіки, галерея працює з медіа, а цей розділ описує проєкт.</p>
+                        <p>Мета — показати, як окремі техніки перетворюються на цілісний інтерфейс: навігацію, фільтри, модальні вікна, адаптивну верстку та інтерактивну галерею.</p>
+                    </article>
+                    <article class="about-card">
+                        <p class="eyebrow">Контент</p>
+                        <h2>Про Dota 2</h2>
+                        <p>Інформація про гру, героїв, карту й турніри подана в оглядовому форматі. Деталі патчів і точні ігрові значення можуть змінюватися, тому для актуальних даних варто звертатися до офіційних джерел.</p>
+                    </article>
+                    <article class="about-card">
+                        <p class="eyebrow">Технології</p>
+                        <h2>Що використано</h2>
+                        <div class="tech-list">
+                            <span>HTML5</span>
+                            <span>CSS3</span>
+                            <span>Без бібліотек</span>
+                        </div>
+                        <p>Сайт працює без збірки та сервера: достатньо відкрити <code>index.html</code> у браузері.</p>
+                    </article>
+                </div>
+            </section>
+
+            <section class="section shell" aria-labelledby="features-title">
+                <div class="section-heading">
+                    <p class="eyebrow">Реалізація</p>
+                    <h2 id="features-title">Що демонструє проєкт</h2>
+                </div>
+                <div class="feature-grid">
+                    <article class="feature-card">
+                        <span class="feature-icon">01</span>
+                        <h3>Семантична розмітка</h3>
+                        <p>Заголовки, навігація, секції, діалоги та форми побудовані на зрозумілих HTML-елементах.</p>
+                    </article>
+                    <article class="feature-card">
+                        <span class="feature-icon">02</span>
+                        <h3>Адаптивна верстка</h3>
+                        <p>CSS Grid і Flexbox перебудовують інтерфейс під великі екрани, планшети та смартфони.</p>
+                    </article>
+                    <article class="feature-card">
+                        <span class="feature-icon">03</span>
+                        <h3>Навігація без перезавантаження</h3>
+                        <p>Хеш-маршрутизація перемикає розділи, підтримує прямі посилання та кнопки «Назад» і «Вперед».</p>
+                    </article>
+                    <article class="feature-card">
+                        <span class="feature-icon">04</span>
+                        <h3>Інтерактивний інтерфейс</h3>
+                        <p>Фільтри, пошук, діалоги, галерея та лайтбокс працюють без фреймворків.</p>
+                    </article>
+                    <article class="feature-card">
+                        <span class="feature-icon">05</span>
+                        <h3>Медіа та лайтбокс</h3>
+                        <p>Галерея підтримує категорії, повноекранний перегляд і клавіатурну навігацію між зображеннями.</p>
+                    </article>
+                    <article class="feature-card">
+                        <span class="feature-icon">06</span>
+                        <h3>Доступність</h3>
+                        <p>Є skip-link, клавіатурна навігація, aria-атрибути, видимий фокус і повага до зменшення анімацій.</p>
+                    </article>
+                </div>
+            </section>
+
+            <section class="section shell" aria-labelledby="sources-title">
+                <div class="about-links">
+                    <div class="section-heading">
+                        <p class="eyebrow">Матеріали</p>
+                        <h2 id="sources-title">Джерела та контакти</h2>
+                        <p class="section-lead">Основні джерела інформації про гру, використані в проєкті.</p>
+                    </div>
+                    <ul class="source-list">
+                        <li>
+                            <a href="https://www.dota2.com/home" target="_blank" rel="noopener noreferrer">
+                                <span><strong>Офіційний сайт Dota 2</strong><small>dota2.com</small></span>
+                                <svg class="icon"><use href="#icon-external"></use></svg>
+                            </a>
+                        </li>
+                        <li>
+                            <a href="https://store.steampowered.com/app/570/Dota_2/" target="_blank" rel="noopener noreferrer">
+                                <span><strong>Dota 2 у Steam</strong><small>store.steampowered.com</small></span>
+                                <svg class="icon"><use href="#icon-external"></use></svg>
+                            </a>
+                        </li>
+                        <li>
+                            <a href="https://liquipedia.net/dota2/Main_Page" target="_blank" rel="noopener noreferrer">
+                                <span><strong>Liquipedia Dota 2</strong><small>liquipedia.net</small></span>
+                                <svg class="icon"><use href="#icon-external"></use></svg>
+                            </a>
+                        </li>
+                    </ul>
+                    <div class="contact-card">
+                        <svg class="icon"><use href="#icon-book"></use></svg>
+                        <div>
+                            <span class="eyebrow">Зворотний зв’язок</span>
+                            <p>Питання щодо проєкту можна надіслати на <a href="mailto:kantkikik2@gmail.com">kantkikik2@gmail.com</a>.</p>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <section class="section shell" aria-labelledby="faq-title">
+                <div class="section-heading">
+                    <p class="eyebrow">Додатково</p>
+                    <h2 id="faq-title">Короткі відповіді</h2>
+                </div>
+                <div class="glossary-grid faq-grid">
+                    <details class="glossary-item">
+                        <summary>Чи пов’язаний цей сайт із Valve? <svg class="icon"><use href="#icon-chevron"></use></svg></summary>
+                        <p>Ні. Це некомерційний навчальний фан-проєкт. Dota 2 і пов’язані матеріали належать Valve Corporation.</p>
+                    </details>
+                    <details class="glossary-item">
+                        <summary>Звідки взяті дані про героїв? <svg class="icon"><use href="#icon-chevron"></use></svg></summary>
+                        <p>Описи базуються на загальнодоступній інформації про героїв Dota 2 та їхні здібності. Вони мають оглядовий характер.</p>
+                    </details>
+                    <details class="glossary-item">
+                        <summary>Чи працює сайт офлайн? <svg class="icon"><use href="#icon-chevron"></use></svg></summary>
+                        <p>Так, сторінку можна відкрити локально: розмітка, стилі та зображення зберігаються в проєкті. Шрифти Google Fonts підвантажуються з мережі, тому без інтернету використовуються системні аналоги.</p>
+                    </details>
+                    <details class="glossary-item">
+                        <summary>Чому точні характеристики можуть відрізнятися? <svg class="icon"><use href="#icon-chevron"></use></svg></summary>
+                        <p>Dota 2 регулярно оновлюється: змінюються баланс, карта й окремі здібності. Для змагань завжди варто звірятися з актуальними патчноутами.</p>
+                    </details>
+                </div>
+            </section>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <div class="shell footer-top">
+            <a class="brand footer-brand" href="#home" aria-label="Dota 2 — фан-портал, на головну">
+                <svg class="brand-mark" viewBox="0 0 64 64" aria-hidden="true">
+                    <path d="M32 4 57 20 48 51 32 60 16 51 7 20Z" fill="#d9533a"/>
+                    <path d="M32 14 44 32 32 50 20 32Z" fill="#0a0b0e"/>
+                    <path d="M32 22 37.5 32 32 42 26.5 32Z" fill="#f2eee6"/>
+                </svg>
+                <span class="brand-copy">
+                    <strong>DOTA <span>2</span></strong>
+                    <small>Фан-портал</small>
+                </span>
+            </a>
+            <p class="footer-note">Навчальний проєкт про світ Dota 2: герої, механіки та галерея. Не пов’язаний із Valve Corporation.</p>
+            <a class="footer-mail" href="mailto:kantkikik2@gmail.com">kantkikik2@gmail.com</a>
+        </div>
+        <div class="shell footer-bottom">
+            <p>© 2026 Dota 2 Fan Portal. Dota 2 та пов’язані матеріали належать Valve Corporation.</p>
+            <nav class="footer-nav" aria-label="Навігація в підвалі">
+                <a href="#heroes">Герої</a>
+                <a href="#world">Ігровий світ</a>
+                <a href="#gallery">Галерея</a>
+                <a href="#about">Про проєкт</a>
+            </nav>
+        </div>
+    </footer>
+
+    <dialog class="modal hero-modal" id="hero-dialog" aria-labelledby="hero-dialog-name">
+        <div class="hero-modal-inner">
+            <button class="modal-close" type="button" data-close-hero aria-label="Закрити інформацію про героя">
+                <svg class="icon"><use href="#icon-close"></use></svg>
+            </button>
+            <div class="hero-modal-media">
+                <img id="hero-dialog-image" src="" alt="">
+                <span class="attribute-badge" id="hero-dialog-attribute"></span>
+            </div>
+            <div class="hero-modal-body">
+                <p class="eyebrow">Герой Dota 2</p>
+                <h2 id="hero-dialog-name"></h2>
+                <p class="hero-modal-tagline" id="hero-dialog-tagline"></p>
+                <div class="hero-modal-meta" id="hero-dialog-meta"></div>
+                <p class="hero-modal-description" id="hero-dialog-description"></p>
+                <h3>Ключові здібності</h3>
+                <ul class="ability-list" id="hero-dialog-abilities"></ul>
+            </div>
+        </div>
+    </dialog>
+
+    <dialog class="modal lightbox" id="lightbox" aria-label="Перегляд зображення галереї">
+        <div class="lightbox-inner">
+            <button class="modal-close lightbox-close" type="button" data-close-lightbox aria-label="Закрити галерею">
+                <svg class="icon"><use href="#icon-close"></use></svg>
+            </button>
+            <div class="lightbox-stage">
+                <button class="lightbox-nav lightbox-prev" type="button" id="lightbox-prev" aria-label="Попереднє зображення">←</button>
+                <img id="lightbox-image" src="" alt="">
+                <button class="lightbox-nav lightbox-next" type="button" id="lightbox-next" aria-label="Наступне зображення">→</button>
+            </div>
+            <div class="lightbox-caption">
+                <div>
+                    <p class="eyebrow" id="lightbox-category"></p>
+                    <h2 id="lightbox-title"></h2>
+                    <p id="lightbox-caption"></p>
+                    <p class="lightbox-credit" id="lightbox-credit"></p>
+                </div>
+                <span class="lightbox-counter" id="lightbox-counter"></span>
+            </div>
+        </div>
+    </dialog>
+
+    <script src="assets/js/data.js" defer></script>
+    <script src="assets/js/app.js" defer></script>
+</body>
+</html>
